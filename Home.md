@@ -7,3 +7,6 @@ You can read update log, guide and doc.
 ***
 ## Information
 [Update log](Update-log)
+
+## Guide
+Coming soon.
