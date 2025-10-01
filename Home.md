@@ -5,5 +5,5 @@ This wiki is for terraria Multimap World mod.\
 You can read update log, guide and doc.
 
 ***
-## Page
+## Information
 [Update log](Update-log)
