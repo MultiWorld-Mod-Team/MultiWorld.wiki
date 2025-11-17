@@ -1,13 +1,13 @@
 This page for see about all mod configuration.
 
-# Main Setting
+## Main Setting
 Main config for world create process.
 * World Generate Mode
   > "Choose mode for world generate."
   > This config is can set mode for world create process.
   > Can set Normal, Special and Random Mod ( read more details in other page )
 
-# Biome Chance
+## Biome Chance
 Config about biome generate chance for world create process in Special mode.
 Can set between 1 to 10. High number for more spawn chance.
 * Forest Chance
@@ -26,7 +26,7 @@ Can set between 1 to 10. High number for more spawn chance.
   > "Eveil biome spawn chance"
   > This config is can set spawn chance for Eveil biome in world create process in Special mode.
 
-# Hard Mode Chance
+## Hard Mode Chance
 Config about hard mode biome generate chance for world create process in Special mode.
 Can set between 1 to 10. High number for more spawn chance.
 * Evil Hard Mode Chance
@@ -39,7 +39,7 @@ Can set between 1 to 10. High number for more spawn chance.
   > "Hard mode Hallow biome spawn chance"
   > This config is can set spawn chance for not Generate Hard mode biome in world create process in Special mode.
 
-# Structure Chance
+## Structure Chance
 Config about structure generate chance for world create process in Special mode.
 Structure can spawn only one time.
 This chance config is for random between "Spawn" and "Not Spawn".
@@ -54,7 +54,7 @@ Can set between 1 to 10. High number for more spawn chance.
   > "Shimmer structure spawn chance"
   > This config is can set spawn chance for Shimmer structure in world create process in Special mode.
 
-# Action
+## Action
 Bottom for run process or do something.
 * Open World Setting Button
   > Bottom for open world setting folder ( read about world setting in other page ).
