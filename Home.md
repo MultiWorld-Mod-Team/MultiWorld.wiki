@@ -6,7 +6,11 @@ You can read update log, guide and doc.
 
 ***
 ## Information
-[Update log](Update-log)
+* [Update log](Update-log)
 
 ## Guide
-Coming soon.
+Guide for use this mod.
+Basic -> Advance -> Dev.
+
+### Basic 
+* [Mod Configuration](Mod-Configuration)
