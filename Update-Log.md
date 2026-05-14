@@ -1,6 +1,8 @@
 This page for see update log in every versions.
 
 ## Versions Index
+* [0.16](#016)
+* [0.15](#015)
 * [0.14](#014)
 * [0.13](#013)
 * [0.12](#012)
@@ -15,6 +17,15 @@ This page for see update log in every versions.
 * [0.3](#03)
 * [0.2](#02)
 * [0.1](#01)
+
+## 0.16
+* Bug fix and optimization.
+* Change World Mirror item sprite.
+
+## 0.15
+* Add new UI in world creation page for select world type.
+* Bug fix for special world type.
+* Move world option from config page to  world creation page.
 
 ## 0.14
 * Change modconfig.
