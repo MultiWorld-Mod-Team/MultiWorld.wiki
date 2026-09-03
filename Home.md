@@ -16,4 +16,4 @@ Basic -> Advance -> Dev.
 * [Mod Configuration](Mod-Configuration)
 
 ### Advance
-* [Custom mod load world](Custom-Mod-Load )
+* [Custom Mod Load World](Custom-Mod-Load-World)
